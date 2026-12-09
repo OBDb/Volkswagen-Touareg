@@ -27,7 +27,7 @@
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A0C"}, "freq": 1, "dbgfilter": { "to": 2018, "years": [2020], "from": 2023 },
   "signals": [
-    {"id": "TOUAREG_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Start/stop battery state of charge"}
+    {"id": "TOUAREG_SSB_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Start/stop battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "cmd": {"22": "2A0E"}, "freq": 5, "dbgfilter": { "to": 2018, "years": [2020], "from": 2023 },
   "signals": [
